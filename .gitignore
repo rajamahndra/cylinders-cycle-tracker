@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vs/
+TestResults/
+backend/Samator.Api/storage/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.taste-skill/

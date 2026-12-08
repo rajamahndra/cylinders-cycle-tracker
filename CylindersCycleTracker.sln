@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{F3E4D9C6-77C0-4D9C-BD20-D2232087D91C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Samator.Api", "backend\Samator.Api\Samator.Api.csproj", "{46E64559-AA60-4635-A241-E4298BD1F8B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Samator.Api.Tests", "backend\Samator.Api.Tests\Samator.Api.Tests.csproj", "{B72A1027-764A-4DA7-ACE6-83F051B8DD67}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{46E64559-AA60-4635-A241-E4298BD1F8B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46E64559-AA60-4635-A241-E4298BD1F8B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46E64559-AA60-4635-A241-E4298BD1F8B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46E64559-AA60-4635-A241-E4298BD1F8B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B72A1027-764A-4DA7-ACE6-83F051B8DD67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B72A1027-764A-4DA7-ACE6-83F051B8DD67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B72A1027-764A-4DA7-ACE6-83F051B8DD67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B72A1027-764A-4DA7-ACE6-83F051B8DD67}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{46E64559-AA60-4635-A241-E4298BD1F8B1} = {F3E4D9C6-77C0-4D9C-BD20-D2232087D91C}
+		{B72A1027-764A-4DA7-ACE6-83F051B8DD67} = {F3E4D9C6-77C0-4D9C-BD20-D2232087D91C}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+.git
+.taste-skill
+**/.env
+**/.env.*
+docs
+**/node_modules
+**/dist
+**/bin
+**/obj
+**/storage
+**/TestResults
